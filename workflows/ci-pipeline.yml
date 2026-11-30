@@ -1,11 +1,11 @@
 
 name: BSIT3 Automated CI Pipeline
 
-on:
+"on":
   push:
-    branches: [ "main" ]
+    branches: [ "master" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "master" ]
 
 jobs:
   build-test-package:
@@ -39,3 +39,5 @@ jobs:
         with:
           name: release-package
           path: app-build-*.zip
+
+
